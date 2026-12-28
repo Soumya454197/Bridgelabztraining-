@@ -1,0 +1,14 @@
+import java.util.Scanner;
+
+// Convert user-entered kilometers to miles
+class KilometersToMilesInput {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        double kilometersPerMile = 1.6;
+        System.out.print("Enter distance in kilometers: ");
+        double kilometers = input.nextDouble();
+        double miles = kilometers / kilometersPerMile;
+        System.out.println("The total miles is " + miles + " mile for the given " + kilometers + " km");
+        input.close();
+    }
+}
